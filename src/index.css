@@ -1,0 +1,4 @@
+.menu a.active {
+  text-decoration: underline;
+  color: rgb(77, 77, 196);
+}
